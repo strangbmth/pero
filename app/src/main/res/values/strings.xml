@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Перо</string>
+    <string name="app_tagline">Ваш бумажный блокнот. Теперь в цифре</string>
+    <string name="onboarding_start">Начать</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_skip_cover">Оставить по умолчанию</string>
+    <string name="onboarding_skip_paper">Выбрать позже в настройках</string>
+    <string name="onboarding_open_notebook">Открыть блокнот</string>
+    <string name="library_title">Библиотека</string>
+    <string name="settings_title">Настройки</string>
+</resources>

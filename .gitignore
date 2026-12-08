@@ -1,0 +1,12 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Android Studio / local config
+local.properties
+.idea/
+*.iml
+.cxx/
+.env

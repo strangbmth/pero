@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pero</string>
+    <string name="app_tagline">Your paper notebook. Now digital</string>
+    <string name="onboarding_start">Get started</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip_cover">Keep default</string>
+    <string name="onboarding_skip_paper">Choose later in settings</string>
+    <string name="onboarding_open_notebook">Open notebook</string>
+    <string name="library_title">Library</string>
+    <string name="settings_title">Settings</string>
+</resources>
